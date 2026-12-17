@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/
+.DS_Store
+# Images téléchargées pour le dataset GANCAX
+ai/datasets/raw/images/
+ai/datasets/raw/images_terrain/
+
+# Gros fichier de données GBIF brut
+ai/datasets/raw/metadata/gbif_occurrences.json
+ai/datasets/processed/occurrences.csv
